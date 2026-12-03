@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-01 22:23 UTC",
+ "updated": "2026-12-03 03:34 UTC",
  "bmj": [
+  {
+   "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e266204?rss=1",
+   "desc": "BMJ Case Reports · Koh, D. S. D., Au Eong, J. T. W., Avrani"
+  },
   {
    "t": "Subcorneal pustular dermatosis presenting with multiple parallel concentric annular plaques resembling erythema gyratum repens",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267366?rss=1",
@@ -12,65 +17,60 @@
    "desc": "BMJ Case Reports · Yasen, A. T., Steedman, B., Oliver, T. C"
   },
   {
+   "t": "Mandibular lytic lesion with concomitant hypercalcaemia: diagnostic and therapeutic challenges",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270268?rss=1",
+   "desc": "BMJ Case Reports · Saikia, R., Panda, S., Kaur, K., Hruaii,"
+  },
+  {
+   "t": "Clinical and multimodal imaging characteristics of torpedo maculopathy",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270289?rss=1",
+   "desc": "BMJ Case Reports · Tsai, L. Q. E., Crosby, N. J., Au Eong, "
+  },
+  {
+   "t": "Atypical thymic carcinoid masquerading as lung malignancy: minimally invasive resection via novel uniportal subxiphoid approach",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270855?rss=1",
+   "desc": "BMJ Case Reports · Kapoor, R., Jain, A., Kumar, S., Kumar, "
+  },
+  {
    "t": "Cardiac tamponade: a complication of paediatric implantable venous access device and how to prevent it",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e271442?rss=1",
    "desc": "BMJ Case Reports · Chinthakunta, S. R., Sundaram, J."
   },
   {
-   "t": "Anaesthetic management of a child with Marden-Walker syndrome",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e272094?rss=1",
-   "desc": "BMJ Case Reports · Elango, Y., Mekala, R. K., Ravi, S."
-  },
-  {
-   "t": "Paraproteinaemia presenting as refractory chronic spontaneous urticaria",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e273359?rss=1",
-   "desc": "BMJ Case Reports · Khan, W., Zaman, M. D."
-  },
-  {
-   "t": "Complete migration of a silicone foley catheter used as a replacement gastrostomy tube resulting in delayed small bowel obstruction",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e274493?rss=1",
-   "desc": "BMJ Case Reports · Khalid, S., Waheed, S., Hussain, S., Ahs"
-  },
-  {
-   "t": "Torsion of a pedunculated subserous uterine fibroid in menopause",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e274554?rss=1",
-   "desc": "BMJ Case Reports · Neves, B. M., Abreu, M. V., Araujo, M. C"
-  },
-  {
-   "t": "Strategic management of posterior zone 1 aggressive retinopathy of prematurity with tractional retinal detachment",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e277565?rss=1",
-   "desc": "BMJ Case Reports · Teegala, K., Belenje, A., Jalali, S."
+   "t": "Pseudoephedrine-associated Stevens-Johnson syndrome with severe mucosal and ocular involvement",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e271836?rss=1",
+   "desc": "BMJ Case Reports · Goradia, E., Glennan, P., Meng, W., Brod"
   }
  ],
  "pubmed": [
   {
-   "t": "Variants in interferon λ are associated with infantile-onset inflammatory bowel disease.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117342/",
+   "t": "Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125617/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Left Ventricular Noncompaction/Hypertrabeculation Phenotype: Clinical, Imaging, Genetic, and Management Insights.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117319/",
+   "t": "Collateral Damage.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125615/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Familial Hypercholesterolemia Across a Family: From Clinical Suspicion to Cascade Screening and Targeted Therapy.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117318/",
+   "t": "At the Heart of the Matter.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125614/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Occult LVAD Outflow Graft Anastomotic Stenosis on Cardiac CT: Value of Advanced Post-Processing.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117317/",
+   "t": "Acute Retinal Necrosis Due to Varicella-Zoster Virus.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125613/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "CPVT, PVC-Induced Cardiomyopathy, and Vasovagal Syncope: When One Diagnosis Is Not Enough.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117316/",
+   "t": "Fetal Micrognathia and DORV-TGA Type Heart Defect Associated With a de Novo Pathogenic MECOM Variant.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125572/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Why Teenagers Lie in a World Where Lying Is Almost Normal.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43117304/",
+   "t": "High-load hepatitis B virus in bronchoalveolar lavage fluid detected by targeted next-generation sequencing in a patient",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125560/",
    "desc": "PubMed 最新病例报告"
   }
  ]
