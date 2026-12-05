@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 05:03 UTC",
+ "updated": "2026-12-05 13:07 UTC",
  "bmj": [
   {
    "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
@@ -12,9 +12,24 @@
    "desc": "BMJ Case Reports · Ongsri, P., Pruksaseat, C., Na Bangchang"
   },
   {
+   "t": "Laryngeal lipoid proteinosis: in-office transnasal laryngoscopy and blue laser ablation",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268399?rss=1",
+   "desc": "BMJ Case Reports · Wcislo, K. M., Watters, C., Watson, N., "
+  },
+  {
    "t": "Myositis ossificans of the semimembranosus muscle in a footballer",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268442?rss=1",
    "desc": "BMJ Case Reports · Yasen, A. T., Steedman, B., Oliver, T. C"
+  },
+  {
+   "t": "Ambulatory robotic single anastomosis duodenal-ileal (SADI) bypass for a patient with a body mass index above 50",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e269638?rss=1",
+   "desc": "BMJ Case Reports · Pucciarelli, D. M., Prasad, R. S., Acost"
+  },
+  {
+   "t": "Asymptomatic large intracranial cyst complicated by intracystic haemorrhage and coma",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270087?rss=1",
+   "desc": "BMJ Case Reports · Perez Anel, S., Rivera-Perez, M.-F., Abb"
   },
   {
    "t": "Mandibular lytic lesion with concomitant hypercalcaemia: diagnostic and therapeutic challenges",
@@ -25,52 +40,37 @@
    "t": "Clinical and multimodal imaging characteristics of torpedo maculopathy",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270289?rss=1",
    "desc": "BMJ Case Reports · Tsai, L. Q. E., Crosby, N. J., Au Eong, "
-  },
-  {
-   "t": "Annular erythematous plaques on the scrotum in secondary syphilis",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270777?rss=1",
-   "desc": "BMJ Case Reports · Fujii, N., Kato, K., Ito, M., Kobayashi,"
-  },
-  {
-   "t": "Atypical thymic carcinoid masquerading as lung malignancy: minimally invasive resection via novel uniportal subxiphoid approach",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270855?rss=1",
-   "desc": "BMJ Case Reports · Kapoor, R., Jain, A., Kumar, S., Kumar, "
-  },
-  {
-   "t": "Cardiac tamponade: a complication of paediatric implantable venous access device and how to prevent it",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e271442?rss=1",
-   "desc": "BMJ Case Reports · Chinthakunta, S. R., Sundaram, J."
   }
  ],
  "pubmed": [
   {
-   "t": "Neonatal cholestasis secondary to congenital error of bile acid synthesis.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132718/",
+   "t": "A Safety Approach to Interstitial Brachytherapy With Laparoscopy-Assisted Applicator Insertion and Bioabsorbable Polygly",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43140351/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Membranous nephropathy with tissue positivity for PLA2R in a patient with chronic graft-versus-host disease.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132699/",
+   "t": "New-Onset Alopecia Areata After Dupilumab in a Child With Atopic Dermatitis: Successful Reinitiation Without Recurrence.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43140290/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Systemic and Intracranial Response to Lorlatinib in ALK-Rearranged NSCLC with Miliary Intrapulmonary Carcinomatosis.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132678/",
+   "t": "A Novel Biventricular Continuous-Flow Assist Device Combination Using the HeartMate 3 LVAD and DuoCor 2 RVAD.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43140281/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Albuminuria and Hypertension Regressing with Phlebotomy Alone in Polycythemia Vera.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43132227/",
+   "t": "Cutaneous Progressive Angiomatosis in a Sugar Glider (Petaurus breviceps).",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43140238/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Microbiologically confirmed biliary-source Kluyvera georgiana bacteremia secondary to acute calculous cholecystitis: a c",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43131750/",
+   "t": "Massive paracetamol overdose in a neonate without acute liver injury: Pharmacokinetic and metabolite analysis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43140011/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Angiography for suspected hepatic pseudoaneurysm in a 9-month-old infant with blunt liver injury: a case report.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43131734/",
+   "t": "Invasive amoebiasis: From clinical suspicion to molecular diagnosis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139698/",
    "desc": "PubMed 最新病例报告"
   }
  ]
