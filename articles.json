@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06 13:04 UTC",
+ "updated": "2026-12-07 14:54 UTC",
  "items": [
   {
    "t": "I followed Beatrix Potter's routine (cosy day in English Countryside)",
    "cat": "文化",
    "src": "englio·B1",
    "link": "https://englio.ai/article/89a4209f-974a-4d66-ac21-939da26ed7a2",
-   "zh": "我效仿了碧雅翠丝·波特的日常（在英格兰乡村度过惬意的一天）"
+   "zh": "我效仿了碧雅翠丝·波特的生活方式（在英格兰乡村度过惬意的一天）"
   },
   {
    "t": "The US-China Race to Establish Permanent Moon Bases",
@@ -48,7 +48,7 @@
    "cat": "科技",
    "src": "englio·C1",
    "link": "https://englio.ai/article/d8a738a0-a9a6-4a5d-986f-c05a607ae076",
-   "zh": "数学家通过人工智能发现的结构统一了数百年来各种圆周率公式"
+   "zh": "数学家通过人工智能发现的结构统一了数百年来的圆周率公式"
   },
   {
    "t": "Raccoons Solve Puzzles for Fun: Study Reveals Information Foraging Behavior",
@@ -69,7 +69,7 @@
    "cat": "其他",
    "src": "englio·B2",
    "link": "https://englio.ai/article/14b76704-74c0-47f1-a4f1-4c638517b1bb",
-   "zh": "为什么星期五逢13号是数学上的必然性"
+   "zh": "为什么星期五逢13号是数学上的必然性？"
   },
   {
    "t": "AI and Robots Revolutionize Biological Experimentation",

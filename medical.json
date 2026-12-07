@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 13:04 UTC",
+ "updated": "2026-12-07 14:54 UTC",
  "bmj": [
   {
    "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
@@ -10,6 +10,11 @@
    "t": "Subcorneal pustular dermatosis presenting with multiple parallel concentric annular plaques resembling erythema gyratum repens",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267366?rss=1",
    "desc": "BMJ Case Reports · Ongsri, P., Pruksaseat, C., Na Bangchang"
+  },
+  {
+   "t": "Reconstructing the adult airway: a customised surgical strategy for acquired laryngotracheal stenosis",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267880?rss=1",
+   "desc": "BMJ Case Reports · Kumar, N., Saravanam, P. K."
   },
   {
    "t": "Laryngeal lipoid proteinosis: in-office transnasal laryngoscopy and blue laser ablation",
@@ -35,42 +40,37 @@
    "t": "Mandibular lytic lesion with concomitant hypercalcaemia: diagnostic and therapeutic challenges",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270268?rss=1",
    "desc": "BMJ Case Reports · Saikia, R., Panda, S., Kaur, K., Hruaii,"
-  },
-  {
-   "t": "Clinical and multimodal imaging characteristics of torpedo maculopathy",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270289?rss=1",
-   "desc": "BMJ Case Reports · Tsai, L. Q. E., Crosby, N. J., Au Eong, "
   }
  ],
  "pubmed": [
   {
-   "t": "Pulsed Radiofrequency Neuromodulation of the Anterior Interosseous Nerve for Pain Control in Trapeziometacarpal Osteoart",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144419/",
+   "t": "Covered Stent Closure of Unroofed Coronary Sinus Atrial Septal Defect Using 3-Dimensional Virtual Planning.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146437/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Basal Cell Carcinomas and Trichoblastomas Associated With Epidermal Nevus.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144418/",
+   "t": "Association of small ubiquitin-like modifier-specific protease 2 with induction treatment response and survival in acute",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146372/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Limb Salvage With Vismodegib in a High-Risk Marjolin Ulcer-Type Basal Cell Carcinoma of the Leg.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144416/",
+   "t": "Therapy-Related AML Following Multimodal Treatment during Long-Term Survival with Nivolumab Therapy for Recurrent Esopha",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146357/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Long-Term Subcutaneous Foslevodopa/Foscarbidopa Infusion Restores Oral Intake and Ambulation in Advanced Parkinson's Dis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144414/",
+   "t": "Preoperative CT-Guided Drainage Enabling Safe Subtotal Resection of a Giant Anterior Mediastinal Dedifferentiated Liposa",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146352/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Advanced Hemodynamic Monitoring During Cesarean Section for Placenta Accreta Spectrum in a Pregnant Patient With Cardiac",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144413/",
+   "t": "Hyperammonaemia Presenting as an Acute Neuropsychiatric Syndrome in an Elderly Patient: A Diagnostic Challenge.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146351/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Non-occlusive Mesenteric Ischemia Following Venoarterial Extracorporeal Membrane Oxygenation for Postcardiotomy Cardioge",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144412/",
+   "t": "Tumor Regression Following Radiotherapy for Primary Cutaneous Plasmacytoma in a Young Patient: A Case Report.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146343/",
    "desc": "PubMed 最新病例报告"
   }
  ]
