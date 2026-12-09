@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 15:17 UTC",
+ "updated": "2026-12-09 17:45 UTC",
  "bmj": [
   {
    "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
@@ -27,6 +27,11 @@
    "desc": "BMJ Case Reports · Yasen, A. T., Steedman, B., Oliver, T. C"
   },
   {
+   "t": "Sequential bilateral thalamic infarctions associated with prolonged migraine aura",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e269542?rss=1",
+   "desc": "BMJ Case Reports · Appiani, F. E., Miraval Marquez, F. K., "
+  },
+  {
    "t": "Ambulatory robotic single anastomosis duodenal-ileal (SADI) bypass for a patient with a body mass index above 50",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e269638?rss=1",
    "desc": "BMJ Case Reports · Pucciarelli, D. M., Prasad, R. S., Acost"
@@ -35,42 +40,37 @@
    "t": "Asymptomatic large intracranial cyst complicated by intracystic haemorrhage and coma",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270087?rss=1",
    "desc": "BMJ Case Reports · Perez Anel, S., Rivera-Perez, M.-F., Abb"
-  },
-  {
-   "t": "Mandibular lytic lesion with concomitant hypercalcaemia: diagnostic and therapeutic challenges",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e270268?rss=1",
-   "desc": "BMJ Case Reports · Saikia, R., Panda, S., Kaur, K., Hruaii,"
   }
  ],
  "pubmed": [
   {
-   "t": "Pseudo-residue after neoadjuvant toripalimab plus RC48 in bladder urothelial carcinoma: a case report and literature rev",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43151175/",
+   "t": "Characteristic thyroid ultrasonographic features in McCune-Albright syndrome: an adjunctive tool for raising diagnostic ",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158706/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Case Report: Contrasting immunophenotype and Ki-67 labeling across papillary/glandular and squamous-differentiated compo",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43151157/",
+   "t": "Cerebral Embolic Protection During Transvenous Extraction of a Malpositioned Left Ventricular Pacemaker Lead.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158673/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Case Report: Experience in treating a liver abscess caused by carbapenem-resistant hypervirulent klebsiella pneumoniae.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43151094/",
+   "t": "Cutibacterium acnes Endoventricular Patch Infection After Dor Ventriculoplasty: Multimodality Imaging Diagnosis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158672/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Case Report: Adult osteopetrosis with massive splenomegaly and concomitant autoimmune hemolytic anemia.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43151089/",
+   "t": "Short-Term Oral Amiodarone Loading Followed by Catheter Ablation Complicated by Torsades de Pointes Electrical Storm.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158671/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Case Report: Complete histopathological response in a patient with pleural mesothelioma.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43151086/",
+   "t": "Rapid, Reversible Ascending Aortic Dilation After Prolonged Levofloxacin in a Child With Relapsed AML.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158670/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Case Report: Change in the (18)F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a ",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43151069/",
+   "t": "Transcatheter Tricuspid Valve Replacement in Hypertrophic Cardiomyopathy and Cardiac Amyloidosis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158669/",
    "desc": "PubMed 最新病例报告"
   }
  ]

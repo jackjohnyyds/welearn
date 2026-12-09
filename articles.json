@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08 15:17 UTC",
+ "updated": "2026-12-09 17:45 UTC",
  "items": [
   {
    "t": "I followed Beatrix Potter's routine (cosy day in English Countryside)",
    "cat": "文化",
    "src": "englio·B1",
    "link": "https://englio.ai/article/89a4209f-974a-4d66-ac21-939da26ed7a2",
-   "zh": "我效仿了碧雅翠丝·波特的日常（在英格兰乡村度过惬意的一天）"
+   "zh": "我遵循了碧雅翠丝·波特的生活方式（在英格兰乡村度过惬意的一天）"
   },
   {
    "t": "The US-China Race to Establish Permanent Moon Bases",
@@ -41,7 +41,7 @@
    "cat": "科技",
    "src": "englio·B2",
    "link": "https://englio.ai/article/e866b236-0c4b-4829-873d-0e4c6e00f76a",
-   "zh": "尽管存在持续的风险，但美国宇航局仍将阿尔忒弥斯二号登月任务的目标日期定在4月1日"
+   "zh": "尽管存在持续的风险，但美国宇航局仍将阿尔忒弥斯二号登月任务的目标日期定为4月1日"
   },
   {
    "t": "Mathematicians Unify Centuries of Pi Formulas Through AI-Discovered Structure",
@@ -55,7 +55,7 @@
    "cat": "科技",
    "src": "englio·B2",
    "link": "https://englio.ai/article/2339c72d-2e5a-4d88-9a0a-e161ac56a55b",
-   "zh": "研究揭示浣熊的觅食行为：它们为了好玩而解谜"
+   "zh": "研究揭示浣熊的觅食行为：它们为了好玩而解谜题"
   },
   {
    "t": "The Mystery of the Runaway Black Hole",
@@ -83,7 +83,7 @@
    "cat": "环境",
    "src": "englio·B2",
    "link": "https://englio.ai/article/e78a1c14-87e2-4a7b-9a7f-46b9678c3c8e",
-   "zh": "美国冬季创高温纪录与气候变化的影响"
+   "zh": "美国冬季创纪录高温与气候变化的影响"
   }
  ]
 }
