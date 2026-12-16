@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:07 UTC",
+ "updated": "2026-12-16 15:12 UTC",
  "bmj": [
   {
    "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
@@ -15,6 +15,11 @@
    "t": "Subcorneal pustular dermatosis presenting with multiple parallel concentric annular plaques resembling erythema gyratum repens",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267366?rss=1",
    "desc": "BMJ Case Reports · Ongsri, P., Pruksaseat, C., Na Bangchang"
+  },
+  {
+   "t": "Presumed immune checkpoint inhibitor-associated keratoconjunctivitis and blepharitis with concurrent enteritis",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267588?rss=1",
+   "desc": "BMJ Case Reports · Kawamura, Y., Hosotani, M., Shikino, K.,"
   },
   {
    "t": "Reconstructing the adult airway: a customised surgical strategy for acquired laryngotracheal stenosis",
@@ -35,42 +40,37 @@
    "t": "Myositis ossificans of the semimembranosus muscle in a footballer",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268442?rss=1",
    "desc": "BMJ Case Reports · Yasen, A. T., Steedman, B., Oliver, T. C"
-  },
-  {
-   "t": "Traumatic eye injury from a corked bottle: management of a retinal detachment with giant retinal tear",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268982?rss=1",
-   "desc": "BMJ Case Reports · Ren, H., Ramsey, D. J."
   }
  ],
  "pubmed": [
   {
-   "t": "Intracardiac Migration of a Retained Left Ventricular Bullet: A Moving Target.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43191650/",
+   "t": "Supercharge (reverse end-to-side) triceps-to-axillary nerve transfer for persistent deltoid paralysis in brachial plexus",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43195043/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Staged Percutaneous Management of Large Aneurysmal Coronary-Pulmonary Artery Fistula With Concomitant Multivessel Corona",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43191649/",
+   "t": "Case Report: SARS-CoV-2 omicron infection and severe cardiac comorbidity in a Trypanosoma cruzi-infected domestic cat an",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43195030/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Multimodality Imaging in the Diagnosis and Management of Left Main Coronary Involvement in Takayasu Arteritis.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43191648/",
+   "t": "Case Report: Primary tracheal mucosa-associated lymphoid tissue lymphoma with a literature review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194998/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Acute Left Main Coronary Artery Compression After Harmony Transcatheter Pulmonary Valve Implantation: Stiff-Guidewire Re",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43191458/",
+   "t": "Surgical and Clinical Insights Into Libman-Sacks Endocarditis of the Mitral Valve: A Case Report and Literature Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194980/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Device Closure of a Traumatic Muscular Ventricular Septal Defect With a Membranous Occluder: A Case Report and Literatur",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43191456/",
+   "t": "Case Report: Hepatic metastasis mimicking a primary liver tumor after a 2-mm pT1aN0 triple-negative breast carcinoma ari",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194975/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Subintimal Intravascular Lithotripsy-Assisted Retrieval of an Entrapped Rotational Atherectomy Burr.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43191454/",
+   "t": "Case Report: tocilizumab in an immunocompetent child with severe human herpesvirus 7-associated encephalitis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194953/",
    "desc": "PubMed 最新病例报告"
   }
  ]
