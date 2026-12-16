@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-14 20:35 UTC",
+ "updated": "2026-12-16 00:07 UTC",
  "bmj": [
   {
    "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e266204?rss=1",
    "desc": "BMJ Case Reports · Koh, D. S. D., Au Eong, J. T. W., Avrani"
+  },
+  {
+   "t": "Use of lower extremity fillet flap for traumatic pelvic outlet and lumbosacral soft tissue reconstruction",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267318?rss=1",
+   "desc": "BMJ Case Reports · Wang, M. R., Sobti, N., McIntire, D. R. "
   },
   {
    "t": "Subcorneal pustular dermatosis presenting with multiple parallel concentric annular plaques resembling erythema gyratum repens",
@@ -17,6 +22,11 @@
    "desc": "BMJ Case Reports · Kumar, N., Saravanam, P. K."
   },
   {
+   "t": "Imaging-pathology correlation in a sacral osteoblastoma",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267912?rss=1",
+   "desc": "BMJ Case Reports · Lon, S., Crespo-Rodriguez, A. M., Vega, "
+  },
+  {
    "t": "Laryngeal lipoid proteinosis: in-office transnasal laryngoscopy and blue laser ablation",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268399?rss=1",
    "desc": "BMJ Case Reports · Wcislo, K. M., Watters, C., Watson, N., "
@@ -27,50 +37,40 @@
    "desc": "BMJ Case Reports · Yasen, A. T., Steedman, B., Oliver, T. C"
   },
   {
-   "t": "Sequential bilateral thalamic infarctions associated with prolonged migraine aura",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e269542?rss=1",
-   "desc": "BMJ Case Reports · Appiani, F. E., Miraval Marquez, F. K., "
-  },
-  {
-   "t": "Ambulatory robotic single anastomosis duodenal-ileal (SADI) bypass for a patient with a body mass index above 50",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e269638?rss=1",
-   "desc": "BMJ Case Reports · Pucciarelli, D. M., Prasad, R. S., Acost"
-  },
-  {
-   "t": "Acquired neuromyotonia negative for commonly associated autoantibodies refractory to conventional therapy treated with rituximab",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e269734?rss=1",
-   "desc": "BMJ Case Reports · Uday, K., Bhoi, S. K., Samal, P., Jha, M"
+   "t": "Traumatic eye injury from a corked bottle: management of a retinal detachment with giant retinal tear",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268982?rss=1",
+   "desc": "BMJ Case Reports · Ren, H., Ramsey, D. J."
   }
  ],
  "pubmed": [
   {
-   "t": "Progressive Hemothorax Secondary to Subclavian Pseudoaneurysm After Pacemaker Implantation: Successful Endovascular Coil",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43184258/",
+   "t": "Intracardiac Migration of a Retained Left Ventricular Bullet: A Moving Target.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43191650/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Primary Cardiac Epithelioid Angiosarcoma Presenting With Systemic Inflammation and Complete Heart Block: A Great Mimicke",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43184257/",
+   "t": "Staged Percutaneous Management of Large Aneurysmal Coronary-Pulmonary Artery Fistula With Concomitant Multivessel Corona",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43191649/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Metoclopramide-Induced Parkinsonism.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43183191/",
+   "t": "Multimodality Imaging in the Diagnosis and Management of Left Main Coronary Involvement in Takayasu Arteritis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43191648/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "O-RADS Ultrasound Risk Stratification System: Pearls and Pitfalls.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43182689/",
+   "t": "Acute Left Main Coronary Artery Compression After Harmony Transcatheter Pulmonary Valve Implantation: Stiff-Guidewire Re",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43191458/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Prevalence of Panton-Valentine leukocidin-positive Staphylococcus aureus in cutaneous abscesses depending on migration s",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43182685/",
+   "t": "Device Closure of a Traumatic Muscular Ventricular Septal Defect With a Membranous Occluder: A Case Report and Literatur",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43191456/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Synchronous Gastric Diffuse Large B-Cell Lymphoma and Pulmonary Squamous Cell Carcinoma Presenting as a Cavitary Lung Le",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43182653/",
+   "t": "Subintimal Intravascular Lithotripsy-Assisted Retrieval of an Entrapped Rotational Atherectomy Burr.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43191454/",
    "desc": "PubMed 最新病例报告"
   }
  ]
