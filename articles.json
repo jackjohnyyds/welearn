@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 11:12 UTC",
+ "updated": "2026-12-23 11:16 UTC",
  "items": [
   {
    "t": "The US-China Race to Establish Permanent Moon Bases",
@@ -13,7 +13,7 @@
    "cat": "",
    "src": "englio·",
    "link": "https://englio.ai/article/d877842a-c35f-4a64-9b7e-4362a6a71586",
-   "zh": "在随机性中寻找π：三种数学方法"
+   "zh": "在随机性中寻找圆周率：三种数学方法"
   },
   {
    "t": "GPS Spoofing in the Strait of Hormuz: A Navigation Crisis",
@@ -27,7 +27,7 @@
    "cat": "",
    "src": "englio·",
    "link": "https://englio.ai/article/8faf496e-0f73-455e-bcf1-8321b93a0656",
-   "zh": "海豚搁浅之谜揭晓：凶手是虎鲸"
+   "zh": "海豚搁浅之谜揭开：凶手竟是虎鲸"
   },
   {
    "t": "NASA Targets April 1 for Artemis II Moon Mission Despite Ongoing Risks",
@@ -41,14 +41,14 @@
    "cat": "",
    "src": "englio·",
    "link": "https://englio.ai/article/d8a738a0-a9a6-4a5d-986f-c05a607ae076",
-   "zh": "数学家通过人工智能发现的结构统一了数百年来各种π的公式"
+   "zh": "数学家通过人工智能发现的结构统一了几个世纪的圆周率公式"
   },
   {
    "t": "Raccoons Solve Puzzles for Fun: Study Reveals Information Foraging Behavior",
    "cat": "",
    "src": "englio·",
    "link": "https://englio.ai/article/2339c72d-2e5a-4d88-9a0a-e161ac56a55b",
-   "zh": "研究揭示浣熊的觅食行为：它们为了好玩而解谜题"
+   "zh": "研究揭示浣熊的觅食行为：它们为了好玩而解决谜题"
   },
   {
    "t": "The Mystery of the Runaway Black Hole",
@@ -70,6 +70,20 @@
    "src": "englio·",
    "link": "https://englio.ai/article/529892cd-dad4-458d-8ceb-0023790295de",
    "zh": "人工智能和机器人正在彻底改变生物学实验"
+  },
+  {
+   "t": "Record Winter Heat in the U.S. and Climate Change Impacts",
+   "cat": "",
+   "src": "englio·",
+   "link": "https://englio.ai/article/e78a1c14-87e2-4a7b-9a7f-46b9678c3c8e",
+   "zh": "美国冬季创高温纪录与气候变化的影响"
+  },
+  {
+   "t": "China Approves First Commercial Brain Implant for Spinal Cord Injuries",
+   "cat": "",
+   "src": "englio·",
+   "link": "https://englio.ai/article/3db667d5-8d6f-4050-9fdd-aff29f7b16a4",
+   "zh": "中国批准首款用于脊髓损伤的商业化脑植入物"
   }
  ]
 }
