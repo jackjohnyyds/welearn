@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 11:16 UTC",
+ "updated": "2026-12-24 11:15 UTC",
  "bmj": [
   {
    "t": "Resolution of metamorphopsia following spontaneous contraction with partial separation of idiopathic epiretinal membrane",
@@ -15,6 +15,11 @@
    "t": "Subcorneal pustular dermatosis presenting with multiple parallel concentric annular plaques resembling erythema gyratum repens",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267366?rss=1",
    "desc": "BMJ Case Reports · Ongsri, P., Pruksaseat, C., Na Bangchang"
+  },
+  {
+   "t": "Third cranial nerve palsy secondary to pituitary apoplexy with cavernous sinus involvement",
+   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e267537?rss=1",
+   "desc": "BMJ Case Reports · Jacob, P., Shea, K., Lim, E. A., Mizoguc"
   },
   {
    "t": "Presumed immune checkpoint inhibitor-associated keratoconjunctivitis and blepharitis with concurrent enteritis",
@@ -35,42 +40,37 @@
    "t": "Laryngeal lipoid proteinosis: in-office transnasal laryngoscopy and blue laser ablation",
    "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268399?rss=1",
    "desc": "BMJ Case Reports · Wcislo, K. M., Watters, C., Watson, N., "
-  },
-  {
-   "t": "Myositis ossificans of the semimembranosus muscle in a footballer",
-   "link": "http://casereports.bmj.com/cgi/content/short/19/12/e268442?rss=1",
-   "desc": "BMJ Case Reports · Yasen, A. T., Steedman, B., Oliver, T. C"
   }
  ],
  "pubmed": [
   {
-   "t": "Effects of Body Weight-supported Treadmill Training in a Patient with Vascular Parkinsonism Secondary to Multiple Cerebr",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43230415/",
+   "t": "Metachronous Bladder Urothelial Carcinoma, Colorectal Adenocarcinoma, and Pancreatic Adenocarcinoma: A Case Report.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237049/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Extralobar Pulmonary Sequestration with Retroperitoneal Continuity via a Bochdalek Defect Presenting as Hemothorax: Preo",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43230414/",
+   "t": "Persistent Hyperglycemia After Acute Pancreatitis in an Older Adult: Diagnostic Challenges.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237048/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "A Rare Case of Scirrhous Gastric Cancer with Extensive Eosinophilic Infiltration of the Gastrointestinal Tract.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43230377/",
+   "t": "When the Valve Slips: Valve-in-Valve Rescue for Delayed Transcatheter Aortic Valve Migration and Severe Paravalvular Lea",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237046/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Integrated Motor Imagery and Physiotherapy May Be Associated with Reduced Fear of Falling and Improved Gait and Balance ",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43230345/",
+   "t": "Modified Kraske Approach to Posterior Sacrectomy for Recurrent Rectal Adenocarcinoma With Sacral Involvement: An Illustr",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237043/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Epignathus Caused by an Immature Teratoma With Rapid and Extensive Intracranial Extension: A Case Report.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43230320/",
+   "t": "Anterior Tibial Stress Fracture With an Underlying Osteoid Osteoma in a Collegiate Basketball Player.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237042/",
    "desc": "PubMed 最新病例报告"
   },
   {
-   "t": "Spontaneous Isolated Abdominal Aortic Dissection Triggered by a Severe Cough and Mimicking Renal Colic.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43230319/",
+   "t": "Thoracoscopic Ligation of an Anomalous Systemic Arterial Supply to the Left Lower Lobe in an Infant: A Case Report.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237041/",
    "desc": "PubMed 最新病例报告"
   }
  ]
